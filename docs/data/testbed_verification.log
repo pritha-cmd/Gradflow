@@ -1,0 +1,15 @@
+--- 2026-12-11 22:51:03Z  dumbbell target 100 Mbit/s, 10 ms
+wire rate  target 100.0  measured 98.28 Mbit/s  (err -1.7%)
+RTT        target 10.0  measured 10.81 ms      (abs err +0.81 ms)
+(info) TCP goodput 93.77 Mbit/s = 95.4% of wire rate
+PASS
+--- 2026-12-11 22:51:20Z  dumbbell target 100 Mbit/s, 20 ms
+wire rate  target 100.0  measured 99.57 Mbit/s  (err -0.4%)
+RTT        target 20.0  measured 21.49 ms      (abs err +1.49 ms)
+(info) TCP goodput 94.40 Mbit/s = 94.8% of wire rate
+FAIL
+--- 2026-12-11 22:51:40Z  dumbbell target 100 Mbit/s, 50 ms
+wire rate  target 100.0  measured 56.73 Mbit/s  (err -43.3%)
+RTT        target 50.0  measured 52.85 ms      (abs err +2.85 ms)
+(info) TCP goodput 69.95 Mbit/s = 123.3% of wire rate
+FAIL
