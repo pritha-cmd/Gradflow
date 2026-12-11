@@ -46,3 +46,10 @@ Implications for the design (decisions to confirm once the transport exists):
 - Timer jitter and CPU contention add noise to RTT and RTO behavior; headline incast runs use
   N <= 16 with senders pinned to distinct cores.
 - Hardware counters unavailable in the VM.
+
+### Unexplained transient (documented, not resolved)
+Three consecutive runs (23:01-23:02Z, log: testbed_verification_v3_unexplained_udp_78pct.log)
+measured ~78% UDP rate. Manual replays, with rx_bytes and tbf's own counter, gave 99.7-99.9%,
+and the script re-run 3 times afterwards gave 99.4-99.9%. Cause not identified (no CPU load,
+no stray processes seen). The script now records both counters and the window length on every
+run and flags disagreement, so any recurrence will be diagnosable.

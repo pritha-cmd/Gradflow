@@ -1,30 +1,25 @@
---- 2026-12-11 22:54:59Z dumbbell 100 Mbit/s, 10 ms, queue 100 pkts
-RTT min/avg/max/mdev = 10.10/10.82/20.45/2.22 ms
-RATE (UDP flood) target 100.0 measured 99.67 Mbit/s (err -0.3%)  PASS
-RTT  target 10.0 measured avg 10.82 ms (abs err +0.82 ms)  PASS
-(info) single TCP flow: 99.36 Mbit/s = 99% of rate; queue/BDP = 1.20
---- 2026-12-11 22:55:32Z dumbbell 100 Mbit/s, 50 ms, queue 100 pkts
-RTT min/avg/max/mdev = 50.26/53.21/100.87/10.94 ms
-RATE (UDP flood) target 100.0 measured 99.93 Mbit/s (err -0.1%)  PASS
-RTT  target 50.0 measured avg 53.21 ms (abs err +3.21 ms)  FAIL
-(info) single TCP flow: 96.28 Mbit/s = 96% of rate; queue/BDP = 0.24
---- 2026-12-11 22:56:03Z dumbbell 100 Mbit/s, 50 ms, queue 420 pkts
-RTT min/avg/max/mdev = 50.17/52.93/101.12/11.06 ms
-RATE (UDP flood) target 100.0 measured 76.47 Mbit/s (err -23.5%)  FAIL
-RTT  target 50.0 measured avg 52.93 ms (abs err +2.93 ms)  FAIL
-(info) single TCP flow: 99.22 Mbit/s = 99% of rate; queue/BDP = 1.01
---- 2026-12-11 22:57:55Z dumbbell 100 Mbit/s, 10 ms, queue 100 pkts
-RTT min/avg/max/mdev = 10.11/10.25/10.52/0.09 ms
-RATE (UDP flood) target 100.0 measured 99.71 Mbit/s (err -0.3%)  PASS
-RTT  target 10.0 measured avg 10.25 ms (abs err +0.25 ms)  PASS
-(info) single TCP flow: 98.98 Mbit/s = 99% of rate; queue/BDP = 1.20
---- 2026-12-11 22:58:29Z dumbbell 100 Mbit/s, 50 ms, queue 100 pkts
-RTT min/avg/max/mdev = 50.22/50.44/50.73/0.15 ms
-RATE (UDP flood) target 100.0 measured 99.69 Mbit/s (err -0.3%)  PASS
-RTT  target 50.0 measured avg 50.44 ms (abs err +0.44 ms)  PASS
-(info) single TCP flow: 95.52 Mbit/s = 96% of rate; queue/BDP = 0.24
---- 2026-12-11 22:59:02Z dumbbell 100 Mbit/s, 50 ms, queue 420 pkts
-RTT min/avg/max/mdev = 50.25/50.47/50.69/0.14 ms
-RATE (UDP flood) target 100.0 measured 99.78 Mbit/s (err -0.2%)  PASS
-RTT  target 50.0 measured avg 50.47 ms (abs err +0.47 ms)  PASS
-(info) single TCP flow: 99.03 Mbit/s = 99% of rate; queue/BDP = 1.01
+--- 2026-12-11 23:06:52Z dumbbell 100 Mbit/s, 10 ms, queue 100 pkts
+RTT min/avg/max/mdev = 10.09/10.29/10.52/0.10 ms
+RATE (UDP flood) target 100.0  rx_bytes 99.43  tbf_sent 99.45 Mbit/s  window 8.02s  (err -0.6%)  PASS
+RTT  target 10.0 measured avg 10.29 ms (abs err +0.29 ms)  PASS
+(info) single TCP flow: 98.63 Mbit/s = 99% of rate; queue/BDP = 1.20
+--- 2026-12-11 23:07:26Z dumbbell 100 Mbit/s, 10 ms, queue 100 pkts
+RTT min/avg/max/mdev = 10.13/10.32/10.48/0.10 ms
+RATE (UDP flood) target 100.0  rx_bytes 99.81  tbf_sent 99.83 Mbit/s  window 8.01s  (err -0.2%)  PASS
+RTT  target 10.0 measured avg 10.32 ms (abs err +0.32 ms)  PASS
+(info) single TCP flow: 98.89 Mbit/s = 99% of rate; queue/BDP = 1.20
+--- 2026-12-11 23:07:59Z dumbbell 100 Mbit/s, 10 ms, queue 100 pkts
+RTT min/avg/max/mdev = 10.19/10.34/10.73/0.13 ms
+RATE (UDP flood) target 100.0  rx_bytes 99.92  tbf_sent 99.85 Mbit/s  window 8.01s  (err -0.1%)  PASS
+RTT  target 10.0 measured avg 10.34 ms (abs err +0.34 ms)  PASS
+(info) single TCP flow: 99.13 Mbit/s = 99% of rate; queue/BDP = 1.20
+--- 2026-12-11 23:09:06Z dumbbell 100 Mbit/s, 50 ms, queue 100 pkts
+RTT min/avg/max/mdev = 50.24/50.45/50.75/0.14 ms
+RATE (UDP flood) target 100.0  rx_bytes 99.89  tbf_sent 99.89 Mbit/s  window 8.01s  (err -0.1%)  PASS
+RTT  target 50.0 measured avg 50.45 ms (abs err +0.45 ms)  PASS
+(info) single TCP flow: 45.63 Mbit/s = 46% of rate; queue/BDP = 0.24
+--- 2026-12-11 23:09:40Z dumbbell 100 Mbit/s, 50 ms, queue 420 pkts
+RTT min/avg/max/mdev = 50.25/50.58/52.90/0.55 ms
+RATE (UDP flood) target 100.0  rx_bytes 99.81  tbf_sent 99.86 Mbit/s  window 8.02s  (err -0.2%)  PASS
+RTT  target 50.0 measured avg 50.58 ms (abs err +0.58 ms)  PASS
+(info) single TCP flow: 75.97 Mbit/s = 76% of rate; queue/BDP = 1.01
