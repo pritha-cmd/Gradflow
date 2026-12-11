@@ -53,3 +53,11 @@ measured ~78% UDP rate. Manual replays, with rx_bytes and tbf's own counter, gav
 and the script re-run 3 times afterwards gave 99.4-99.9%. Cause not identified (no CPU load,
 no stray processes seen). The script now records both counters and the window length on every
 run and flags disagreement, so any recurrence will be diagnosable.
+
+## Incast testbed verification (testbed/verify_incast.sh; log: docs/data/incast_testbed_verification.log)
+N UDP floods, each offering the bottleneck rate (total offered = N x rate), 100 Mbit/s bottleneck,
+50-packet drop-tail queue on the switch port toward the receiver. Receiver rx_bytes and tbf's own
+Sent counter agree and equal the target within 0.1% for N=4 and N=16; drops occur at the
+bottleneck queue (tc 'dropped'). Note: at N=16 iperf3 printed one control-stream error during
+setup (cause not investigated; the measurement window was unaffected). Only relative comparisons
+between protocols will be reported.
