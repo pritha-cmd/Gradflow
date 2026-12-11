@@ -1,0 +1,10 @@
+build*/
+*.o
+*.a
+perf.data*
+callgrind.out*
+gmon.out
+*.pcap
+__pycache__/
+.venv/
+*.swp
