@@ -1,0 +1,4 @@
+--- 2026-12-11 23:12:16Z incast N=4 bottleneck 100 Mbit/s queue 50 pkts
+offered 400 Mbit/s; rx_bytes 100.13  tbf_sent 100.05 Mbit/s (window 8.02s, err +0.1%); bottleneck drops in window: 217180  PASS
+--- 2026-12-11 23:13:27Z incast N=16 bottleneck 100 Mbit/s queue 50 pkts
+offered 1600 Mbit/s; rx_bytes 100.04  tbf_sent 99.88 Mbit/s (window 8.05s, err +0.0%); bottleneck drops in window: 1007463  PASS
