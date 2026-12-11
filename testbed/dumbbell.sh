@@ -36,7 +36,7 @@ up() {
   #  2) tbf (child): token bucket filter, the rate limiter, with a finite queue
   # The queue lives in tbf. "limit" is its byte capacity, derived from LIMIT_PKTS * 1500.
   local limit_bytes=$((limit * 1500))
-  ip netns exec $NS_SND tc qdisc add dev veth_snd root handle 1: netem delay ${delay}ms
+  ip netns exec $NS_SND tc qdisc add dev veth_snd root handle 1: netem delay ${delay}ms limit 100000
   ip netns exec $NS_SND tc qdisc add dev veth_snd parent 1:1 handle 10: \
       tbf rate ${rate}mbit burst 16k limit ${limit_bytes}
   echo "up: ${rate} Mbit/s, ${delay} ms one-way delay, queue ${limit} pkts"
